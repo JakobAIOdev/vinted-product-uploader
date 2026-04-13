@@ -1,0 +1,2 @@
+title,description,brand_id,brand,size_id,catalog_id,price,currency,package_size_id,color_ids,condition_ids,image_dir,photo_urls,is_unisex
+Test Jacke,Uploaded with the Go Vinted uploader example,14,Adidas,103,1908,10,EUR,1,1|10,3,,https://example.com/photo.png,false

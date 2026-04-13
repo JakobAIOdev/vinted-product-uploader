@@ -1,0 +1,8 @@
+.env
+products.csv
+proxies.txt
+images/
+output/*.csv
+*.tmp
+vinted-uploader
+main
