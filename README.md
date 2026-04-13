@@ -6,6 +6,10 @@ It is intentionally simple: one command reads `products.csv`, uploads each row w
 
 Use it only for accounts and listings you control.
 
+## Disclaimer
+
+This project is provided for educational purposes only. It is not affiliated with, endorsed by, or sponsored by Vinted. You are responsible for using it in compliance with Vinted's Terms of Service and all applicable laws. The authors are not responsible for account restrictions, listing removals, or any other consequences resulting from misuse.
+
 ## What It Does
 
 For each product row, the uploader:
